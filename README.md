@@ -17,11 +17,11 @@
 - Proxmox + Docker, reverse proxy, SSL, VPN-restricted services
 
 ## Tech Stack
-Languages: Python, SQL, Dart
-ML & Data: PyTorch, Scikit-learn, Transformers, Pandas, Polars, NumPy
-LLMs & NLP: RAG, Fine-tuning, Agentic Systems, vLLM
-Backend: FastAPI, Flask, SQLAlchemy, PostgreSQL
-DevOps: Docker, Linux, Git, Proxmox, CI/CD
+- Languages: Python, SQL, Dart
+- ML & Data: PyTorch, Scikit-learn, Transformers, Pandas, Polars, NumPy
+- LLMs & NLP: RAG, Fine-tuning, Agentic Systems, vLLM
+- Backend: FastAPI, Flask, SQLAlchemy, PostgreSQL
+- DevOps: Docker, Linux, Git, Proxmox, CI/CD
 
 ## Connect
 - LinkedIn: [Mohammed-o-alageel](https://www.linkedin.com/in/mohammed-o-alageel)
