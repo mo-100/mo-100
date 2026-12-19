@@ -2,7 +2,7 @@
 > Data Scientist & ML Engineer building production ML & NLP systems in Riyadh, KSA.
 
 ## About
-- Currently @ Mozn — building AI systems at scale
+- Currently @ Mozn - building AI systems at scale
 - Background: Computer Science - KSU
 - Strongest in: Python, SQL, FastAPI, LLMs, RAG, Docker, CI/CD
 
