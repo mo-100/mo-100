@@ -1,9 +1,9 @@
 # Hi, I'm Mohammed 👋
-> Data Scientist & ML Engineer building production ML & NLP systems in Riyadh, KSA.
 
 ## About
-- Currently @ Mozn - building AI systems at scale
+- Currently a Data Scientist at Mozn
 - Background: Computer Science - KSU
+- Interested in Automation, Data and AI
 - Strongest in: Python, SQL, FastAPI, LLMs, RAG, Docker, CI/CD
 
 ## Connect
